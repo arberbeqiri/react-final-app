@@ -14,10 +14,11 @@ function App() {
       <Input
         id="id"
         type="text"
-        placeholder="Enter your name"
+        placeholder="enter your name"
         value='name'
         onChange={onChangeInput}
       />
+      <h1 className="text-2xl font-bold text-gray-800">Hello!</h1>
     </>
   )
 }
