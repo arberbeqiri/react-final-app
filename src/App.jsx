@@ -10,9 +10,14 @@ function App() {
 
   return (
     <>
-      <Button  >
-
-      </Button>
+      <Button type="button" onClick={onClickEvent}><p>Click here</p></Button>
+      <Input
+        id="id"
+        type="text"
+        placeholder="Enter your name"
+        value='name'
+        onChange={onChangeInput}
+      />
     </>
   )
 }
