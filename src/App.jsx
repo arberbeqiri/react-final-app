@@ -26,7 +26,7 @@ function App() {
 
           <Route path="/product" element={<Product />} />
           <Route path="/cart" element={<Cart />} />
-          <Route path="*" element={<NotFound />} />
+          <Route path="*" element={<Register />} />
 
         </Routes>
       </div>

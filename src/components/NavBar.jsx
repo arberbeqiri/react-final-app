@@ -8,7 +8,7 @@ function NavBar() {
         { label: 'Register', to: '/register' },
         { label: 'Product', to: '/product' },
         { label: 'Cart', to: '/cart' }
-        { label: 'NotFound', to: '/notfound' }
+
     ]
     return (
         <header className="bg-slate-800 text-white p-4">
@@ -18,7 +18,7 @@ function NavBar() {
                     {
                         links.map((link) => (
 
-                            <NavLink key={link.to} end >
+                            <NavLink key={link.to} to={link.to} end>
                                 <li>{link.label}</li>
 
                             </NavLink>
