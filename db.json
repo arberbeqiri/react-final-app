@@ -1,3 +1,23 @@
 {
-    "users": []
+  "users": [
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "id": "L18vKCgy7sg"
+    },
+    {
+      "name": "arber beqiri",
+      "email": "arberbeqiri71@gmail.com",
+      "password": "nnnnnnnnn",
+      "id": "uBTIG6A3NBU"
+    },
+    {
+      "name": "arber ",
+      "email": "arberbeqiri@gmail.com",
+      "password": "arber",
+      "id": "pEc9xzigVSk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
